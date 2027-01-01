@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "oceanorealista:block/turbina_lado",
+    "north": "oceanorealista:block/turbina_frente",
+    "south": "oceanorealista:block/turbina_helice",
+    "east": "oceanorealista:block/turbina_lado",
+    "west": "oceanorealista:block/turbina_lado",
+    "up": "oceanorealista:block/turbina_lado",
+    "down": "oceanorealista:block/turbina_lado"
+  }
+}

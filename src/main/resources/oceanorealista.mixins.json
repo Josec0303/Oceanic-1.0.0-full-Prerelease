@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "package": "com.oceanorealista.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["AguaIgualMixin"],
+  "client": ["AguaVainillaMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
